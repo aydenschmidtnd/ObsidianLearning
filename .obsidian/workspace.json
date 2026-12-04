@@ -1,24 +1,24 @@
 {
   "main": {
-    "id": "a9758e58d0a1b609",
+    "id": "bd21b10f7a618567",
     "type": "split",
     "children": [
       {
-        "id": "d9a8edce7109bfc9",
+        "id": "1ad744ffa04e9dd6",
         "type": "tabs",
         "children": [
           {
-            "id": "226630de024b93b8",
+            "id": "27ee209d9240d918",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Archive/First Research Plan.md",
+                "file": "Templates/Project.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "First Research Plan"
+              "title": "Project"
             }
           }
         ]
@@ -27,15 +27,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "a68c0e35b75d30aa",
+    "id": "8aac0809c625cc66",
     "type": "split",
     "children": [
       {
-        "id": "b8bef26864df8c90",
+        "id": "79d0d07012928f35",
         "type": "tabs",
         "children": [
           {
-            "id": "5b1670eb6854c1f2",
+            "id": "f9aa5e6682774c40",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -50,7 +50,7 @@
             }
           },
           {
-            "id": "af30843fbdf2e06d",
+            "id": "349c19d7dfdad832",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -67,14 +67,11 @@
             }
           },
           {
-            "id": "a02350bcd68e0936",
+            "id": "38caa7bf265850d7",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {
-                "showSearch": false,
-                "searchQuery": ""
-              },
+              "state": {},
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
@@ -86,20 +83,19 @@
     "width": 300
   },
   "right": {
-    "id": "ad7bf286289ef100",
+    "id": "77d8ad32d8a0f6d6",
     "type": "split",
     "children": [
       {
-        "id": "af8d0767e75cad9a",
+        "id": "40298053bdcefa54",
         "type": "tabs",
         "children": [
           {
-            "id": "18c2f23f4a08fa36",
+            "id": "c3965b50930e25f7",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Things to Research (embedded)/Ideas for things to research/Books to read for embedded software and other resources.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,12 +109,11 @@
             }
           },
           {
-            "id": "ae414f79fdf7b723",
+            "id": "c3fd860e68058f2f",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Things to Research (embedded)/Subjects.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -127,7 +122,7 @@
             }
           },
           {
-            "id": "9cec65d133c3a83f",
+            "id": "c5bfce48af8fb778",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -142,12 +137,25 @@
             }
           },
           {
-            "id": "8fb565a8a155667a",
+            "id": "9bb3569be66ab96f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-ghost",
+              "title": "all-properties"
+            }
+          },
+          {
+            "id": "1479377c0b342dc2",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Things to Research (embedded)/Subjects.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -171,53 +179,48 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "custom-sort:Toggle custom sorting": false,
-      "flashcards-obsidian:Update Anki from current note": false
+      "bases:Create new base": false
     }
   },
-  "active": "5b1670eb6854c1f2",
+  "active": "27ee209d9240d918",
   "lastOpenFiles": [
-    "Archive/ChatGPT Plan.md",
-    "Sources/Books/Embedded Systems Design.md",
-    "Sources/Books/An Embedded Software Primer.md",
-    "Sources/Books/Making Embedded Systems/Chapter 1/Chapter 1 Notes.md",
-    "Sources/Books/Making Embedded Systems/Chapter 1/Interrupt by Memfault (reading).md",
-    "Work/Log/2026-09-29.md",
-    "Templates/Project.md",
-    "Templates/Examples/Example - Work Log.md",
     "Templates/Work Log.md",
+    "Templates/Project.md",
+    "Work/Log/2026-09-29.md",
     "Templates/Examples/Example - Project.md",
-    "Planning/Study Plan/Phase 2 - Peripherals and Drivers.md",
-    "Planning/Core Focus.md",
-    "Planning/Examples/Example - Project.md",
+    "Templates/Examples/Example - Work Log.md",
     "Templates/Examples",
-    "Work/Log/Sep26/2026-09-29.md",
-    "Planning/Examples/Example - Work Log.md",
-    "Planning/Examples",
-    "Templates/Project.md.tmp.14860.171f0dc9d1fc",
-    "Templates/Work Log.md.tmp.14860.f25130579fe7",
-    "01 Software Engineering/Software Architecture & Design/Event-Driven Architecture.md",
-    "01 Software Engineering/Software Architecture & Design/Active Objects.md",
-    "01 Software Engineering/Toolchain & Build/Docker.md",
-    "Projects/Mini Ventilator Controller.md",
-    "04 Medical Devices/Documentation & Traceability/Requirements Traceability.md",
-    "04 Medical Devices/Risk Management/Risk Controls.md",
-    "04 Medical Devices/Risk Management/ISO 14971.md",
-    "04 Medical Devices/Regulations & Standards/SOUP.md",
-    "04 Medical Devices/Regulations & Standards/Software Safety Classes.md",
-    "04 Medical Devices/Regulations & Standards/IEC 62304.md",
-    "04 Medical Devices/Respiratory Physiology/Airway Resistance.md",
     "06 Control Systems/Feedback & PID",
+    "Planning/Where Notes Go.md",
     "09 AI & Machine Learning/TinyML",
     "09 AI & Machine Learning",
-    "08 AI & Machine Learning/TinyML",
-    "08 AI & Machine Learning",
+    "Planning/Core Focus.md",
+    "07 Security/Secure Boot & Firmware Updates",
     "07 Security/Cryptography Basics",
-    "Attachments/Pasted image 20240914194506.png",
-    "Untitled.canvas",
-    "Personal/Attachments/Pasted image 20250425141341.png",
-    "Personal/Attachments/Pasted image 20240914194506.png",
-    "Attachments/Pasted image 20250425141341.png"
+    "03 Hardware/Power & Batteries",
+    "03 Hardware/EMC",
+    "08 Math & Physics",
+    "02 Embedded Systems/MCU Cores & Assembly/MSP430G2xxx/Addressing Modes.md",
+    "02 Embedded Systems/MCU Cores & Assembly/MSP430G2xxx/Status Bits.md",
+    "02 Embedded Systems/MCU Cores & Assembly/MSP430G2xxx/Instruction Set.md",
+    "02 Embedded Systems/MCU Cores & Assembly/MSP430G2xxx",
+    "01 Software Engineering/Toolchain & Build/Docker.md",
+    "Work/Log/Sep26/2026-09-29.md",
+    "01 Software Engineering/Docker/Docker Architecture.md",
+    "01 Software Engineering/Testing & Verification/Unit Testing.md",
+    "Sources/Books/Reading List.md",
+    "Sources/Books/Programming Embedded Systems in C and C++.md",
+    "Sources/Books/The Art of Electronics (3rd ed.).md",
+    "Sources/Books/The Manga Guide to Microprocessors.md",
+    "Sources/Books/Fundamentals of Embedded Software.md",
+    "Sources/Books/An Embedded Software Primer.md",
+    "Sources/Books/Embedded Systems Design.md",
+    "Sources/Books/The Hardware Startup.md",
+    "Sources/Books/Prototype to Product.md",
+    "Interview Prep/Interview questions 2.md",
+    "Interview Prep/Interview questions.md",
+    "Interview Prep/Answers/A - Swap highest bit of each nibble.md",
+    "Attachments/Pasted image 20250425141341.png",
+    "Attachments/Pasted image 20240914194506.png"
   ]
 }
