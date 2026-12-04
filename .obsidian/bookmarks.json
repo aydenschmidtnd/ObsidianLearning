@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "type": "group",
+      "ctime": 1790658810764,
+      "items": [
+        {
+          "type": "group",
+          "ctime": 1790658810764,
+          "items": [],
+          "title": "Archive"
+        },
+        {
+          "type": "group",
+          "ctime": 1790658810764,
+          "items": [],
+          "title": "Attachments"
+        },
+        {
+          "type": "group",
+          "ctime": 1790658810764,
+          "items": [],
+          "title": "Planning"
+        },
+        {
+          "type": "group",
+          "ctime": 1790658810764,
+          "items": [],
+          "title": "Projects"
+        },
+        {
+          "type": "group",
+          "ctime": 1790658810764,
+          "items": [],
+          "title": "Sources"
+        },
+        {
+          "type": "file",
+          "ctime": 1790658810764,
+          "path": "Project Ideas.md",
+          "subpath": "#^-"
+        }
+      ],
+      "title": "sortspec"
+    }
+  ]
+}

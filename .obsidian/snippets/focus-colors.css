@@ -1,0 +1,41 @@
+/* ============================================================
+   Focus colours: marks the 80/20 "Core Focus" items in red.
+   Catppuccin red: Mocha (dark) #f38ba8 · Latte (light) #d20f39
+
+   To mark something else as focus, add one line to the list:
+     a folder → [data-path="Folder/Subfolder"],
+     a note   → [data-path="Folder/Note.md"],
+   Paths use forward slashes, exactly as the file explorer shows them.
+   Keep a comma after every line except the last.
+   ============================================================ */
+
+body.theme-dark  { --focus-red: #f38ba8; }
+body.theme-light { --focus-red: #d20f39; }
+
+:is(.nav-folder-title, .nav-file-title):is(
+  /* Focus topics (see Planning/Core Focus) */
+  [data-path="01 Software Engineering/C Programming"],
+  [data-path="01 Software Engineering/Software Architecture & Design"],
+  [data-path="02 Embedded Systems/Boot & Memory"],
+  [data-path="02 Embedded Systems/MCU Cores & Assembly"],
+  [data-path="02 Embedded Systems/Interrupts & Exceptions"],
+  [data-path="02 Embedded Systems/RTOS & Concurrency"],
+  [data-path="02 Embedded Systems/Debugging"],
+  [data-path="02 Embedded Systems/Peripherals & Drivers"],
+  [data-path="02 Embedded Systems/Fault Handling & Reliability"],
+  [data-path="04 Medical Devices/Regulations & Standards"],
+  [data-path="04 Medical Devices/Risk Management"],
+  [data-path="04 Medical Devices/Respiratory Physiology"],
+  [data-path="04 Medical Devices/Documentation & Traceability"],
+  [data-path="06 Control Systems/Feedback & PID"],
+  [data-path="06 Control Systems/Signal Processing"],
+
+  /* Focus projects and notes */
+  [data-path="Planning/Core Focus.md"]
+) {
+  --nav-item-color: var(--focus-red);
+  --nav-item-color-hover: var(--focus-red);
+  --nav-collapse-icon-color: var(--focus-red);
+  color: var(--focus-red);
+  font-weight: 600;
+}

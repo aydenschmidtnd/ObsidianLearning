@@ -1,0 +1,12 @@
+{
+  "livePreview": false,
+  "defaultViewMode": "preview",
+  "attachmentFolderPath": "Attachments",
+  "readableLineLength": false,
+  "strictLineBreaks": false,
+  "showInlineTitle": true,
+  "showLineNumber": true,
+  "rightToLeft": false,
+  "vimMode": true,
+  "propertiesInDocument": "hidden"
+}

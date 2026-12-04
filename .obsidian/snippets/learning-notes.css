@@ -1,0 +1,60 @@
+/* ============================================================
+   Learning notes: colour-coded labels for Project and Work Log
+   notes. Applies only to notes with  cssclasses: learning-note
+   in their properties (the templates add it).
+
+     **Q:**                 top-level bullet      → blue
+     **My guess:**          sub-bullet            → peach
+     [ ] **Checked answer:** sub-bullet checkbox  → white (dark) / normal text (light)
+     ## Section headings                          → red
+
+   Dark = Catppuccin Mocha. Light = Catppuccin Latte, darkened
+   where needed so text stays readable on white (4.5:1+).
+   ============================================================ */
+
+body.theme-dark {
+  --ln-question: #89b4fa;
+  --ln-guess:    #fab387;
+  --ln-answer:   #ffffff;
+  --ln-heading:  #f38ba8;
+}
+body.theme-light {
+  --ln-question: #1e66f5;
+  --ln-guess:    #b8480a;
+  --ln-answer:   var(--text-normal);
+  --ln-heading:  #d20f39;
+}
+
+/* ---------- Section headings ---------- */
+.learning-note h2,
+.learning-note .HyperMD-header-2,
+.learning-note .HyperMD-header-2 .cm-header {
+  color: var(--ln-heading);
+}
+.learning-note h2 {
+  padding-bottom: 4px;
+  border-bottom: 1px solid color-mix(in srgb, var(--ln-heading) 35%, transparent);
+}
+
+/* ---------- Reading view ---------- */
+.learning-note li > strong                       { color: var(--ln-question); }
+.learning-note li li:not(.task-list-item) > strong { color: var(--ln-guess); }
+.learning-note li li.task-list-item > strong     { color: var(--ln-answer); }
+
+/* ---------- Editing view (Live Preview and source mode) ---------- */
+.learning-note .HyperMD-list-line-1 .cm-strong                            { color: var(--ln-question); }
+.learning-note .HyperMD-list-line-2:not(.HyperMD-task-line) .cm-strong    { color: var(--ln-guess); }
+.learning-note .HyperMD-list-line-2.HyperMD-task-line .cm-strong          { color: var(--ln-answer); }
+
+/* Checked answer label: coloured but not bold */
+.learning-note li li.task-list-item > strong,
+.learning-note .HyperMD-list-line-2.HyperMD-task-line .cm-strong {
+  font-weight: normal;
+}
+
+/* A ticked answer stays fully readable (no strikethrough, no fading) */
+.learning-note li li.task-list-item,
+.learning-note .HyperMD-list-line-2.HyperMD-task-line {
+  --checklist-done-decoration: none;
+  --checklist-done-color: var(--text-normal);
+}

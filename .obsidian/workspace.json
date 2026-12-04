@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "a9758e58d0a1b609",
+    "type": "split",
+    "children": [
+      {
+        "id": "d9a8edce7109bfc9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "226630de024b93b8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sources/Books/Embedded Systems Design.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Embedded Systems Design"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a68c0e35b75d30aa",
+    "type": "split",
+    "children": [
+      {
+        "id": "b8bef26864df8c90",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5b1670eb6854c1f2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "af30843fbdf2e06d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a02350bcd68e0936",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ad7bf286289ef100",
+    "type": "split",
+    "children": [
+      {
+        "id": "af8d0767e75cad9a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "18c2f23f4a08fa36",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Things to Research (embedded)/Ideas for things to research/Books to read for embedded software and other resources.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "ae414f79fdf7b723",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Things to Research (embedded)/Subjects.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "9cec65d133c3a83f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "8fb565a8a155667a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Things to Research (embedded)/Subjects.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "5b1670eb6854c1f2",
+  "lastOpenFiles": [
+    "Sources/Books/An Embedded Software Primer.md",
+    "Sources/Books/Making Embedded Systems/Chapter 1/Chapter 1 Notes.md",
+    "Sources/Books/Making Embedded Systems/Chapter 1/Interrupt by Memfault (reading).md",
+    "Work/Log/2026-09-29.md",
+    "Templates/Project.md",
+    "Templates/Examples/Example - Work Log.md",
+    "Templates/Work Log.md",
+    "Templates/Examples/Example - Project.md",
+    "Planning/Study Plan/Phase 2 - Peripherals and Drivers.md",
+    "Planning/Core Focus.md",
+    "Planning/Examples/Example - Project.md",
+    "Templates/Examples",
+    "Work/Log/Sep26/2026-09-29.md",
+    "Planning/Examples/Example - Work Log.md",
+    "Planning/Examples",
+    "Templates/Project.md.tmp.14860.171f0dc9d1fc",
+    "Templates/Work Log.md.tmp.14860.f25130579fe7",
+    "01 Software Engineering/Software Architecture & Design/Event-Driven Architecture.md",
+    "01 Software Engineering/Software Architecture & Design/Active Objects.md",
+    "01 Software Engineering/Toolchain & Build/Docker.md",
+    "Projects/Mini Ventilator Controller.md",
+    "04 Medical Devices/Documentation & Traceability/Requirements Traceability.md",
+    "04 Medical Devices/Risk Management/Risk Controls.md",
+    "04 Medical Devices/Risk Management/ISO 14971.md",
+    "04 Medical Devices/Regulations & Standards/SOUP.md",
+    "04 Medical Devices/Regulations & Standards/Software Safety Classes.md",
+    "04 Medical Devices/Regulations & Standards/IEC 62304.md",
+    "04 Medical Devices/Respiratory Physiology/Airway Resistance.md",
+    "04 Medical Devices/Respiratory Physiology/Lung Compliance.md",
+    "04 Medical Devices/Respiratory Physiology/Pressure Flow and Volume.md",
+    "06 Control Systems/Feedback & PID",
+    "09 AI & Machine Learning/TinyML",
+    "09 AI & Machine Learning",
+    "08 AI & Machine Learning/TinyML",
+    "08 AI & Machine Learning",
+    "07 Security/Cryptography Basics",
+    "Attachments/Pasted image 20240914194506.png",
+    "Untitled.canvas",
+    "Personal/Attachments/Pasted image 20250425141341.png",
+    "Personal/Attachments/Pasted image 20240914194506.png",
+    "Attachments/Pasted image 20250425141341.png"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "cssTheme": "",
+  "enabledCssSnippets": [
+    "full-titles",
+    "focus-colors",
+    "learning-notes"
+  ],
+  "theme": "obsidian",
+  "showRibbon": true
+}
