@@ -1,5 +1,0 @@
--  Creating filesystem in Linux
--  Control LEDs via Bluetooth and control using voice
--  Use PIC18F4620 and write everything from scratch to make it work
--  Use FreeRTOS to do something cool
--  Integrate Ceedling/Unity/FFF to create testing for RPN Calculator project

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sources/Books/Embedded Systems Design.md",
+                "file": "Archive/First Research Plan.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Embedded Systems Design"
+              "title": "First Research Plan"
             }
           }
         ]
@@ -171,11 +171,15 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "custom-sort:Toggle custom sorting": false,
+      "flashcards-obsidian:Update Anki from current note": false
     }
   },
   "active": "5b1670eb6854c1f2",
   "lastOpenFiles": [
+    "Archive/ChatGPT Plan.md",
+    "Sources/Books/Embedded Systems Design.md",
     "Sources/Books/An Embedded Software Primer.md",
     "Sources/Books/Making Embedded Systems/Chapter 1/Chapter 1 Notes.md",
     "Sources/Books/Making Embedded Systems/Chapter 1/Interrupt by Memfault (reading).md",
@@ -204,8 +208,6 @@
     "04 Medical Devices/Regulations & Standards/Software Safety Classes.md",
     "04 Medical Devices/Regulations & Standards/IEC 62304.md",
     "04 Medical Devices/Respiratory Physiology/Airway Resistance.md",
-    "04 Medical Devices/Respiratory Physiology/Lung Compliance.md",
-    "04 Medical Devices/Respiratory Physiology/Pressure Flow and Volume.md",
     "06 Control Systems/Feedback & PID",
     "09 AI & Machine Learning/TinyML",
     "09 AI & Machine Learning",
